@@ -59,4 +59,4 @@ Thanks to Dr. Kotru for teaching ECE 439, and to Dr. Uwe Schroeder (NaMLab) for 
 
 ---
 
-📫 Connect with me on [LinkedIn](https://www.linkedin.com/in/YOUR-PROFILE)
+📫 Connect with me on [LinkedIn](https://www.linkedin.com/in/matt-kuykendall-/)
